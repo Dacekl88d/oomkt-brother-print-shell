@@ -1,0 +1,3 @@
+把 Brother DCP-L2548DW 官方驱动“解压后”的文件（含 .inf / .cat / .dll 等）整个放进本 driver 文件夹（可带子文件夹）。
+官方安装包 .exe 通常可用 7-Zip 解压，或运行一次后在 C:\Program Files\Brother 或 %TEMP% 中找到解压出的 .inf 目录。
+然后运行 build_exe.bat，驱动会被打进单个 EXE。
